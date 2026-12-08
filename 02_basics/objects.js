@@ -49,3 +49,13 @@ const obj6 = Object.assign({},obj1,obj2,obj3,obj4)
 //this is another method which is used to merge the object using the assig method 
 console.log(obj6)
 
+// destructing of the atributes i sdone for easy acess
+
+const user = {
+    name : "krushna",
+    id : 123
+}
+
+const {name:nav}= user
+console.log(nav)
+//this is called as destructing of attributes 
